@@ -19,13 +19,13 @@ class CliTests(unittest.TestCase):
     def test_validate(self):
         code, out, err = self.run_cli(["validate"])
         self.assertEqual(code, 0, err)
-        self.assertIn("OK: 134 entries", out)
+        self.assertIn("OK: 157 entries", out)
 
     def test_stats_json(self):
         code, out, err = self.run_cli(["stats", "--json"])
         self.assertEqual(code, 0, err)
         data = json.loads(out)
-        self.assertEqual(data["entries"], 134)
+        self.assertEqual(data["entries"], 157)
         self.assertEqual(data["by_kind"]["lexicon"], 61)
 
     def test_lookup_finds_lexicon_and_variant(self):
@@ -54,6 +54,23 @@ class CliTests(unittest.TestCase):
             self.assertEqual(code, 0, err)
             self.assertIn("Wrote 101 chat-format records", out)
             self.assertEqual(len(path.read_text(encoding="utf-8").splitlines()), 101)
+
+    def test_export_gloss_with_pronunciation(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "all.jsonl"
+            code, out, err = self.run_cli(
+                [
+                    "export",
+                    "--out",
+                    str(path),
+                    "--tasks",
+                    "gloss",
+                    "--include-pronunciation",
+                ]
+            )
+            self.assertEqual(code, 0, err)
+            self.assertIn("Wrote 157 chat-format records", out)
+            self.assertEqual(len(path.read_text(encoding="utf-8").splitlines()), 157)
 
     def test_export_rejects_unknown_task(self):
         with tempfile.TemporaryDirectory() as tmp:

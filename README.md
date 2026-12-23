@@ -13,10 +13,10 @@ Pahang Malay has no ISO 639-3 language code and little public machine-readable
 language data. Researchers who want to test dialect understanding, retrieval, or
 fine-tuning usually start from scratch. This repository provides:
 
-- **134 source-linked seed entries**: lexicon, pronunciation/IPA, regional pronouns,
+- **157 source-linked seed entries**: lexicon, pronunciation/IPA, regional pronouns,
   intensifiers, particles, and example phrases.
-- **Pinned provenance**: two Wikipedia revisions (English and Malay), with URLs,
-  timestamps, licenses, and SHA-256 digests.
+- **Pinned provenance**: two Wikipedia revisions (English and Malay) plus a
+  peer-reviewed UKM/JATMA article, with URLs, dates, licenses, and SHA-256 digests.
 - **A zero-dependency CLI** for validation, lookup, statistics, and chat-format JSONL
   export.
 - **A JSON Schema, data card, and test suite** so others can extend the dataset
@@ -51,7 +51,7 @@ Example:
 
 ```text
 $ pahang-dialect validate
-OK: 134 entries across 2 sources
+OK: 157 entries across 3 sources
 
 $ pahang-dialect lookup "machoong"
 pd-lex-036 [lexicon] reloh
@@ -72,12 +72,12 @@ Wrote 303 chat-format records to build/pahang_sft.jsonl
 | Kind | Count | Examples / notes |
 | --- | ---: | --- |
 | `lexicon` | 61 | Core vocabulary and regional alternants |
-| `pronunciation` | 33 | IPA realisations and regional forms |
+| `pronunciation` | 56 | IPA realisations: 33 regional phonology items plus 23 Rompin pronoun cells |
 | `pronoun` | 17 | Pronouns and river-specific variants |
 | `intensifier` | 11 | Forms such as *busuk melantong* |
 | `particle` | 7 | Particles such as *la*, *kot*, *kek* |
 | `phrase` | 5 | Short example phrases |
-| **Total** | **134** | All `status: source-linked` |
+| **Total** | **157** | All `status: source-linked` |
 
 Each entry includes `id`, `kind`, `orthography`, `pahang`, `standard_malay`,
 `english`, `region`, `variants`, `source_ids`, `source_location`, `status`, and
@@ -105,19 +105,29 @@ See [`data/schema.json`](data/schema.json) and a sample:
 
 ## Sources and provenance
 
-Both sources are pinned to specific revisions and are licensed CC-BY-SA-4.0:
+The two Wikipedia sources are pinned to specific revisions and licensed
+CC-BY-SA-4.0. The JATMA article is CC-BY-4.0, and its Table 1 forms are adapted into
+this CC-BY-SA-4.0 dataset with attribution.
 
-| Source | Revision | Timestamp | License |
+| Source | Identifier | Date | License |
 | --- | --- | --- | --- |
-| [Pahang Malay — English Wikipedia](https://en.wikipedia.org/w/index.php?oldid=1391393208) | 1391393208 | 2026-12-14T01:38:58Z | CC-BY-SA-4.0 |
-| [Bahasa Melayu Pahang — Malay Wikipedia](https://ms.wikipedia.org/w/index.php?oldid=6818820) | 6818820 | 2026-04-06T17:28:05Z | CC-BY-SA-4.0 |
+| [Pahang Malay — English Wikipedia](https://en.wikipedia.org/w/index.php?oldid=1391393208) | rev. 1391393208 | 2026-12-14T01:38:58Z | CC-BY-SA-4.0 |
+| [Bahasa Melayu Pahang — Malay Wikipedia](https://ms.wikipedia.org/w/index.php?oldid=6818820) | rev. 6818820 | 2026-04-06T17:28:05Z | CC-BY-SA-4.0 |
+| [Junaini Kasdan et al., "Variasi kata ganti nama diri dalam dialek Melayu, Rompin, Pahang"](https://journalarticle.ukm.my/21662/) | JATMA 11(1), 31–50, doi:[10.17576/jatma-2023-1101-04](https://doi.org/10.17576/jatma-2023-1101-04) | 2023 | CC-BY-4.0 |
 
-The raw wikitext snapshots are kept in `research/` for reproducibility. Verify them
-with:
+Raw snapshots of all three sources are kept in `research/` for reproducibility.
+Verify them with:
 
 ```bash
 python3 scripts/fetch_sources.py --check
 ```
+
+Nine additional community word lists (two Scribd dictionaries, six blogs, and one
+Scribd archive document), plus two further blog word lists, were checked for
+corroboration and discovery. No explicit
+reuse license was found for them, so their text is **not** copied into the dataset;
+URLs, HTTP status, snapshot hashes, and license notes are recorded in
+[`research/source_review.json`](research/source_review.json).
 
 See [`ATTRIBUTION.md`](ATTRIBUTION.md) for detailed attribution, changes made, and
 the articles' own scholarly references (Collins 1989; Asmah Omar 2008; Tarmizi
@@ -149,15 +159,16 @@ benchmark.
 
 ## Limitations
 
-- **Small and non-exhaustive.** 134 entries are a seed, not a dictionary or corpus.
-- **No native-speaker review yet.** `source-linked` means traceable to Wikipedia,
-  not confirmed by a Pahang speaker.
+- **Small and non-exhaustive.** 157 entries are a seed, not a dictionary or corpus.
+- **No native-speaker review yet.** `source-linked` means traceable to a cited
+  source, not confirmed by a Pahang speaker.
 - **Regional variation is flattened.** Many entries use `Pahang (general)`; where
   the source names a river or region, that is recorded, but coverage is uneven.
 - **Spelling varies.** Pahang Malay has no single standard orthography; variants
-  from the two Wikipedia articles are kept rather than silently merged.
-- **Wikipedia is a secondary source.** The articles cite academic work; for formal
-  research, consult the original publications and community consultants.
+  from the cited sources are kept rather than silently merged.
+- **Mostly secondary sources.** Most entries come from Wikipedia, which cites
+  academic work; 23 come from one peer-reviewed Rompin study. For formal research,
+  consult the original publications and community consultants.
 - **No ISO 639-3 code.** Glottolog identifies Pahang Malay as `paha1256`; the
   language is often treated as a Malay dialect continuum.
 
@@ -183,10 +194,11 @@ Read [`CONTRIBUTING.md`](CONTRIBUTING.md). In short:
 
 If you redistribute the dataset or a model trained on it, keep the attribution and
 ShareAlike terms. This repository is independent research and is not affiliated
-with Wikipedia, the Wikimedia Foundation, or any institution.
+with Wikipedia, the Wikimedia Foundation, Universiti Kebangsaan Malaysia, or any
+institution.
 
 ## Citation
 
-See [`CITATION.cff`](CITATION.cff). If you use the seed data academically, cite both
-the repository and the Wikipedia revisions listed in `data/sources.json`, and follow
-the underlying scholarly references where possible.
+See [`CITATION.cff`](CITATION.cff). If you use the seed data academically, cite the
+repository and the sources listed in `data/sources.json`, and follow the underlying
+scholarly references where possible.

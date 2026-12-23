@@ -44,10 +44,10 @@ Use `--tasks dialect_to_standard,gloss` to select tasks.
 IPA entries (`kind: pronunciation`) are excluded by default; `--include-pronunciation`
 adds them to `dialect_to_standard` and `gloss` exports.
 
-Default counts at v0.1.0:
+Default counts in v0.2.0:
 
-- 101 text entries × 3 tasks = 303 records
-- with `--include-pronunciation`: 369 records (402 minus 33 `standard_to_dialect` records skipped for IPA-only entries)
+- 101 text (Rumi) entries × 3 tasks = 303 records
+- with `--include-pronunciation`: 415 records (471 minus 56 `standard_to_dialect` records skipped for IPA-only entries)
 
 ## Workflow A: small fine-tuning experiment
 
@@ -81,7 +81,7 @@ Source: English Wikipedia rev 1391393208; Malay Wikipedia rev 6818820
 Question: What does "reloh" mean?
 ```
 
-Retrieval is usually more appropriate for a 134-entry seed dataset than fine-tuning
+Retrieval is usually more appropriate for a 157-entry seed dataset than fine-tuning
 because it keeps provenance visible.
 
 ## Workflow C: evaluation prompts
@@ -99,11 +99,13 @@ glosses. Be careful:
 ## Caveats and responsible use
 
 - This is not a conversational corpus, not audio, and not native-speaker validated.
+- Nine additional community blogs and Scribd word lists were checked for corroboration
+  only and are not included in the dataset; see `research/source_review.json`.
 - Pahang Malay varies by river/region; many entries use `Pahang (general)`.
 - Variants are preserved as attested alternatives, not as judgment of correctness.
 - Do not use model output from this tiny dataset as an authoritative translation for
   legal, medical, or safety-critical purposes.
-- Do not claim "we trained an AI that speaks Pahang Malay" based only on a 134-entry
+- Do not claim "we trained an AI that speaks Pahang Malay" based only on a 157-entry
   seed set.
 - If you publish results, cite the repository, the pinned Wikipedia revisions, and
   the underlying academic references in `ATTRIBUTION.md`.

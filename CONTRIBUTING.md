@@ -49,8 +49,8 @@ Tests use only the standard library and `pytest` (you can also run
 
 When adding a new source, include:
 
-- `id`, `title`, `url`, `revision_timestamp`, `license`, and notes
-- `raw_url` and `sha256` if it is a wiki revision snapshot
+- `id`, `title`, `url`, `revision_timestamp` or `publication_date`, `license`, and notes
+- `raw_url` (for a wiki revision snapshot) or `pdf_url` (for a PDF), plus `sha256`
 - `license_url`
 
 ## Reviewing status

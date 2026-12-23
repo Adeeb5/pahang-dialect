@@ -7,13 +7,14 @@ responsible for the final content.
 ## What was AI-assisted
 
 - Repository scaffolding, CLI code, validation logic, tests, and documentation drafts.
-- Restructuring the two cited Wikipedia revisions into JSONL entries, including
-  normalizing glosses and merging variants into fields.
+- Restructuring the two cited Wikipedia revisions and the JATMA Table 1 cells into
+  JSONL entries, including normalizing glosses and merging variants into fields.
 
 ## Safeguards
 
 - All seed entries are source-linked to pinned revisions of the two Wikipedia
-  articles; the raw wikitext snapshots and SHA-256 digests are stored for audit.
+  articles or to Table 1 of the open-access JATMA article; raw wikitext/PDF snapshots
+  and SHA-256 digests are stored for audit.
 - No dialect forms were generated from model memory; forms not present in the cited
   sources were not added.
 - Every entry is marked `source-linked` rather than `community-reviewed` until native

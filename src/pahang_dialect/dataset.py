@@ -246,8 +246,12 @@ def validate(data_dir: Path | None = None) -> ValidationReport:
             errors.append(f"source {source_id}: missing url")
         if not _is_nonempty_string(source.get("license")):
             errors.append(f"source {source_id}: missing license")
-        if not _is_nonempty_string(source.get("revision_timestamp")):
-            errors.append(f"source {source_id}: missing revision_timestamp")
+        if not _is_nonempty_string(
+            source.get("revision_timestamp")
+        ) and not _is_nonempty_string(source.get("publication_date")):
+            errors.append(
+                f"source {source_id}: missing revision_timestamp or publication_date"
+            )
 
     try:
         entries = load_entries(directory)

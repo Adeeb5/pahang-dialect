@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Fetch pinned Wikipedia revisions and verify their SHA-256 digests.
+"""Fetch the pinned source documents and verify their SHA-256 digests.
 
 Usage:
     python scripts/fetch_sources.py [--out research]
@@ -41,14 +41,19 @@ def main() -> int:
     ]
     ok = True
     for source in sources:
-        filename = FILENAMES.get(source["id"], source["id"] + ".wikitext")
+        filename = source.get("local_file") or FILENAMES.get(
+            source["id"], source["id"] + ".wikitext"
+        )
         path = out / filename
         if not args.check:
+            download_url = source.get("raw_url") or source.get("pdf_url")
+            if not download_url:
+                raise SystemExit(f"No download URL for source {source['id']}")
             request = urllib.request.Request(
-                source["raw_url"],
+                download_url,
                 headers={"User-Agent": "pahang-dialect-provenance/0.1"},
             )
-            with urllib.request.urlopen(request, timeout=60) as response:
+            with urllib.request.urlopen(request, timeout=120) as response:
                 data = response.read()
             path.write_bytes(data)
         digest = hashlib.sha256(path.read_bytes()).hexdigest()

@@ -1,8 +1,8 @@
 cff-version: 1.2.0
-message: "If you use this dataset or toolkit, please cite it and the cited Wikipedia revisions. Data is CC-BY-SA-4.0; code is MIT."
+message: "If you use this dataset or toolkit, please cite it and the sources listed in data/sources.json. Data is CC-BY-SA-4.0; code is MIT."
 type: dataset
 title: "pahang-dialect: Pahang Malay dialect seed dataset and LLM toolkit"
-version: "0.1.0"
+version: "0.2.0"
 date-released: "2026-12-23"
 authors:
   - family-names: "Adeeb"
@@ -35,3 +35,21 @@ references:
       name: "Wikipedia Bahasa Melayu"
     url: "https://ms.wikipedia.org/w/index.php?oldid=6818820"
     notes: "Revision 6818820, 2026-04-06T17:28:05Z, CC-BY-SA-4.0"
+  - type: article
+    title: "Variasi kata ganti nama diri dalam dialek Melayu, Rompin, Pahang: analisis geolinguistik"
+    authors:
+      - family-names: "Kasdan"
+        given-names: "Junaini"
+      - family-names: "Azmay"
+        given-names: "Nur Afiqah"
+      - family-names: "Shamsuri"
+        given-names: "Anis Shahira"
+    journal: "International Journal of the Malay World and Civilisation"
+    volume: "11"
+    issue: "1"
+    start: "31"
+    end: "50"
+    year: 2023
+    doi: "10.17576/jatma-2023-1101-04"
+    url: "https://journalarticle.ukm.my/21662/"
+    license: "CC-BY-4.0"

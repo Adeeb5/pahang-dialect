@@ -1,4 +1,4 @@
-# Data Card: Pahang Malay Seed Dataset (v0.1.0)
+# Data Card: Pahang Malay Seed Dataset (v0.2.0)
 
 ## Overview
 
@@ -7,9 +7,9 @@ Pahang*) lexical, pronunciation, pronominal, intensifier, particle, and phrase
 items. It is designed as a reproducible starting point for language-technology
 research and community data collection, not as a representative corpus.
 
-- **Version:** 0.1.0
+- **Version:** 0.2.0
 - **Released:** 2026-12-23
-- **Entries:** 134
+- **Entries:** 157
 - **Format:** JSON Lines (UTF-8)
 - **Data license:** CC-BY-SA-4.0
 - **Code license:** MIT
@@ -21,12 +21,12 @@ research and community data collection, not as a representative corpus.
 | Kind | Count | Description |
 | --- | ---: | --- |
 | `lexicon` | 61 | Pahang Malay words with Standard Malay and English glosses |
-| `pronunciation` | 33 | IPA realisations, some with river-specific forms |
+| `pronunciation` | 56 | IPA realisations: 33 Wikipedia items plus 23 Rompin pronoun cells from JATMA |
 | `pronoun` | 17 | Pronouns and regional alternants |
 | `intensifier` | 11 | Intensifier constructions (Kata penguat) |
 | `particle` | 7 | Discourse particles (Bunga Bahasa) |
 | `phrase` | 5 | Short example phrases, some with IPA |
-| **Total** | **134** | |
+| **Total** | **157** | |
 
 All entries have `status: "source-linked"`. None has `status:
 "community-reviewed"` yet.
@@ -41,17 +41,24 @@ See `data/schema.json` for the JSON Schema.
 
 ## Collection process
 
-This seed was extracted in December 2026 from two Wikipedia articles, pinned to
-specific revisions:
+This seed was extracted in December 2026 from two Wikipedia articles and one
+peer-reviewed journal article, each pinned to a specific revision or publication:
 
 1. **English Wikipedia, "Pahang Malay"** (revision 1391393208, 2026-12-14)
    - Vocabulary table, intensifiers, phonology/IPA tables, pronouns, and sample phrases.
 2. **Malay Wikipedia, "Bahasa Melayu Pahang"** (revision 6818820, 2026-04-06)
    - Kosa kata vocabulary, regional pronouns, Bunga Bahasa particles, and Kata penguat.
+3. **Junaini Kasdan, Nur Afiqah Azmay & Anis Shahira Shamsuri (2023),**
+   "Variasi kata ganti nama diri dalam dialek Melayu, Rompin, Pahang: analisis
+   geolinguistik", *JATMA* 11(1), 31–50, doi:10.17576/jatma-2023-1101-04 (CC-BY-4.0)
+   - Table 1 (p. 37) pronoun variants, transcribed as 23 IPA entries (one per cell).
 
-The wikitext snapshots and SHA-256 digests are stored in `research/` and
-`data/sources.json`. No fieldwork, interviews, audio recordings, or web-scraped
-social media were used for this seed.
+The wikitext and PDF snapshots and SHA-256 digests are stored in `research/` and
+`data/sources.json`. No new fieldwork, interviews, audio recordings, or web-scraped
+social media were collected by the dataset author. Nine additional community word
+lists (Scribd documents and blogs), plus two further blog word lists, were checked
+for corroboration only because no explicit reuse license was found; see
+`research/source_review.json`.
 
 ### Preprocessing
 
@@ -61,6 +68,9 @@ social media were used for this seed.
 - English glosses were standardized (for example, "colour" to "color").
 - Pronoun entries list regional forms in `regional_forms`; common forms are stored
   in `variants`.
+- JATMA Table 1 cells were kept one entry per cell, so forms shared across pronoun
+  columns appear more than once. IPA was copied verbatim; where later tables print a
+  slightly different character variant, that is recorded in `notes`.
 - No new dialect forms were added by the dataset builder.
 
 ## Intended uses
@@ -91,8 +101,9 @@ social media were used for this seed.
   contributions that add named reviewer confirmation can promote entries to
   `community-reviewed`.
 - Coverage bias: Wikipedia coverage favors conspicuous lexical differences and
-  pronunciation examples; it under-represents everyday conversation, morphology,
-  syntax, pragmatics, code-switching, and subdialect variation.
+  pronunciation examples; the JATMA source is a single Rompin pronoun study. The
+  dataset under-represents everyday conversation, morphology, syntax, pragmatics,
+  code-switching, and wider subdialect variation.
 - Orthographic variation: there is no single standard spelling; `variants` preserves
   alternate forms instead of selecting one as uniquely correct.
 
@@ -112,12 +123,13 @@ social media were used for this seed.
 
 - Pahang Malay is a living language spoken by communities in Pahang. Contributions
   should respect speakers, obtain consent for recordings, and avoid stereotyping.
-- Source articles are CC-BY-SA-4.0; this dataset preserves attribution and
-  ShareAlike terms. See `ATTRIBUTION.md`.
+- The two Wikipedia sources are CC-BY-SA-4.0 and the JATMA article is CC-BY-4.0;
+  this dataset preserves attribution and ShareAlike terms for the adapted data. See
+  `ATTRIBUTION.md`.
 - Data does not contain personal data, but future audio or conversational additions
   must address consent, speaker anonymity, and community governance.
-- AI-assisted tooling may have been used to restructure source material; all facts
-  remain traceable to the cited revisions. See `docs/AI_DISCLOSURE.md`.
+- AI-assisted tooling was used to restructure source material; all facts remain
+  traceable to the cited revisions and article. See `docs/AI_DISCLOSURE.md`.
 
 ## Maintenance
 
@@ -128,6 +140,6 @@ schedule.
 
 ## Citation
 
-See `CITATION.cff`. When using the data, cite the repository, the two Wikipedia
-revisions, and where possible the underlying academic references named in
+See `CITATION.cff`. When using the data, cite the repository, the sources listed in
+`data/sources.json`, and where possible the underlying academic references named in
 `ATTRIBUTION.md`.

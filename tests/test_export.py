@@ -19,7 +19,7 @@ class ExportTests(unittest.TestCase):
         records = build_sft_records(self.entries)
         self.assertTrue(records)
         self.assertTrue(all(r["metadata"]["kind"] != "pronunciation" for r in records))
-        self.assertEqual(len(records), (134 - 33) * 3)
+        self.assertEqual(len(records), (157 - 56) * 3)
 
     def test_tasks_have_chat_messages(self):
         records = build_sft_records(self.entries, ["dialect_to_standard"])
@@ -46,12 +46,29 @@ class ExportTests(unittest.TestCase):
             include_pronunciation=True,
         )
         pronunciation = [r for r in records if r["metadata"]["kind"] == "pronunciation"]
-        self.assertEqual(len(pronunciation), 33)
+        self.assertEqual(len(pronunciation), 56)
         self.assertTrue(all(r["task"] == "dialect_to_standard" for r in pronunciation))
 
-    def test_total_with_pronunciation_is_369(self):
+    def test_total_with_pronunciation_is_415(self):
         records = build_sft_records(self.entries, include_pronunciation=True)
-        self.assertEqual(len(records), 369)
+        self.assertEqual(len(records), 415)
+
+    def test_rompin_pronunciation_record_keeps_source(self):
+        records = build_sft_records(
+            self.entries,
+            ["gloss"],
+            include_pronunciation=True,
+        )
+        rompin = [
+            record
+            for record in records
+            if record["metadata"]["source_ids"] == ["jatma-2023-rompin-pronouns"]
+        ]
+        self.assertEqual(len(rompin), 23)
+        self.assertEqual(rompin[0]["metadata"]["region"], "Rompin, Pahang")
+        self.assertEqual(
+            rompin[0]["messages"][1]["content"].splitlines()[0], "Pahang Malay: [sɑjə]"
+        )
 
     def test_unknown_task_raises(self):
         with self.assertRaises(ValueError):
