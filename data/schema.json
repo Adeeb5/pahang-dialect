@@ -1,0 +1,104 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/Adeeb5/pahang-dialect/blob/main/data/schema.json",
+  "title": "Pahang dialect seed entry",
+  "description": "One source-linked entry in data/pahang_seed.jsonl. Entries describe Pahang Malay forms or pronunciations and are not native-speaker validated unless status is community-reviewed.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "kind",
+    "orthography",
+    "pahang",
+    "standard_malay",
+    "english",
+    "region",
+    "source_ids",
+    "source_location",
+    "status",
+    "license"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^pd-(lex|pro|int|phr|prt|pron)-[0-9]{3}$",
+      "description": "Stable identifier. The prefix encodes the kind."
+    },
+    "kind": {
+      "type": "string",
+      "enum": ["lexicon", "pronoun", "intensifier", "phrase", "particle", "pronunciation"]
+    },
+    "orthography": {
+      "type": "string",
+      "enum": ["rumi", "ipa"],
+      "description": "Script or transcription used in the pahang field."
+    },
+    "pahang": {
+      "type": "string",
+      "minLength": 1,
+      "description": "The Pahang Malay form (Rumi) or IPA realisation (when kind is pronunciation)."
+    },
+    "variants": {
+      "type": "array",
+      "items": {"type": "string", "minLength": 1},
+      "uniqueItems": true,
+      "default": [],
+      "description": "Alternative forms attested by the cited source. Variants may belong to different subdialects."
+    },
+    "standard_malay": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Standard Malay gloss or correspondence."
+    },
+    "english": {
+      "type": "string",
+      "minLength": 1,
+      "description": "English gloss or meaning."
+    },
+    "region": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Region or subdialect described by the source, or 'Pahang (general)' when unspecified."
+    },
+    "regional_forms": {
+      "type": "object",
+      "additionalProperties": {"type": "string", "minLength": 1},
+      "description": "Optional mapping from named river/region to a form, used by pronunciation entries."
+    },
+    "ipa": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Optional IPA transcription for a phrase or lexical entry."
+    },
+    "source_ids": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {"type": "string", "minLength": 1},
+      "description": "Identifiers from data/sources.json."
+    },
+    "source_location": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Section, table, or row in the cited source(s)."
+    },
+    "notes": {
+      "type": "string",
+      "description": "Caveats, spelling differences between sources, or etymology noted by the source."
+    },
+    "tags": {
+      "type": "array",
+      "items": {"type": "string", "minLength": 1},
+      "uniqueItems": true
+    },
+    "status": {
+      "type": "string",
+      "enum": ["source-linked", "community-reviewed", "needs-review"],
+      "description": "source-linked means traceable to a cited source but not checked by a native speaker; community-reviewed means a named reviewer confirmed it."
+    },
+    "license": {
+      "type": "string",
+      "const": "CC-BY-SA-4.0"
+    }
+  }
+}

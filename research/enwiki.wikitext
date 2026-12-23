@@ -1,0 +1,371 @@
+{{Short description|Malayan language}}
+{{Infobox language
+|name=Pahang Malay
+|native_name=Base Pahang, Cakak Pahang
+|alt_name={{lang|ms-arab|{{Script|Arab|بهاس ملايو ڤهڠ}}}}
+|states=[[Malaysia]] 
+|ethnicity=[[Pahang Malays]] 
+|region=[[Pahang]], [[Terengganu]] (Pasir Raja in Hulu Dungun) 
+|speakers= 
+|date=
+|ref=
+|family_color=Austronesian
+|fam2=[[Malayo-Polynesian languages|Malayo-Polynesian]]
+|fam3=(disputed)
+|fam4=[[Malayic languages|Malayic]]
+|iso_exception = dialect
+|glotto=paha1256
+|notice=IPA
+}}
+
+'''Pahang Malay''' ([[Standard Malay]]: {{Lang|zsm|Bahasa Melayu Pahang}}; [[Jawi alphabet|Jawi]]: {{lang|ms-arab|{{Script|Arab|بهاس ملايو ڤهڠ}}}}) is a [[Malayic languages|Malayic language]] spoken in the [[Malaysia]]n state of [[Pahang]] centre of the [[Malay Peninsula]]. It is locally considered a "[[dialect]]" (''[[Languages of Malaysia#Malay|loghat]]'';<ref>{{harvnb|Collins|1989|p=237}}</ref> hence also known as {{lang|ms|loghat Pahang}}) under the [[Languages of Malaysia#Malay|"Malay"]] umbrella and regarded as the dominant one spoken along the vast riverine systems of Pahang, but co-exists with other Malay {{lang|ms|loghat}} traditionally spoken in the state. Along the coastline of Pahang, [[Terengganu Malay]] is spoken in a narrow strip of sometimes discontiguous fishing villages and towns.<ref>{{harvnb|Collins|1989|p=251}}</ref> Another dialect spoken in [[Tioman]] island is a distinct Malay variant and most closely related to [[Riau Islands Province|Riau Archipelago]] [[subdialect]] spoken in [[Natuna]] and [[Anambas]] islands in the [[South China Sea]], together forming a [[dialect continuum]] between the Malay dialects of [[Borneo]] and those of the mainland [[Malay Peninsula|Peninsula]] and [[Sumatra]].
+
+Nonetheless, the essential unity of Pahang and Terengganu Malay is demonstrated by the number of shared lexical, syntactic, and phonetics innovations. Both varieties, along with [[Kelantan Malay]], have been classified under the subgroup of the East Coast dialect of the [[Malay Peninsula]], due to their possible common origin.<ref>{{harvnb|Collins|1989|pp=253–254}}</ref>
+
+Pahang Malay is known for its sharp rise and fall of tone and quick flowing accent. It exhibits a number of differences from the [[Standard Malay|standardized "formal" Malay]] used nationally with other Malaysian states, particularly in phonology and vocabulary.<ref>{{harvnb|Tarmizi Hasrah|Rahim Aman|Shahidi A.H|2010|pp=320–321}}</ref> Even though it shares many similarities with standard Malay, the dialect in its purest form remains unintelligible to standard Malay speakers. There are a number of sub-dialects of Pahang Malay identified by linguists, but the form spoken in the vicinity of Pahang's [[List of capitals in Malaysia|royal capital]], [[Pekan District|Pekan]], is considered as its 'standard sub-dialect'.<ref>{{harvnb|Asmah Omar|2008|p=294}}</ref>
+
+The dialect is traditionally written in [[Jawi script]], but its role as the main writing language has been replaced with Standard Malay written in [[Rumi script|Rumi]]. A local radio station, [[Pahang FM]], broadcasts in this dialect.<ref>{{harvnb|Pahang Delights|2005}}</ref>
+
+==Name==
+Pahang Malay is [[Exonym and endonym|natively]] referred to as {{Lang|mis|base Pahang}} ({{IPA|/basɘ pahã(ŋ)/}}; Standard Malay: {{Lang|zsm|bahasa Pahang}}; {{lang|ms-arab|{{Script|Arab|بهاس ڤهڠ}}}}), or {{Lang|mis|cakak Pahang}} ({{IPA|/tʃakaʔ pahã(ŋ)/}}; Standard Malay: {{Lang|zsm|cakap Pahang}}; {{lang|ms-arab|{{Script|Arab|چاكڤ ڤهڠ}}}}). However, in academic writings, it is alternatively known as {{Lang|zsm|bahasa Melayu Pahang}} or {{Lang|zsm|dialek Pahang}}. The term ''Pahang'' itself originated from the name of the state which in turn derived from the name of [[Pahang River]], where the early civilisation in the state could have developed from.<ref>{{harvnb|Milner|2010|p=19}}</ref> There have been many theories on the origin of the name Pahang. Local lore states that it is derived from the corruption of the name ''[[:ms:Pokok Mahang|Mahang]]'' tree ([[Macaranga]]).<ref>{{harvnb|Tan|Tan|1978|p=90}}</ref> On the other hand, William Linehan relates the early foundation of the state to the settlers from the ancient Khmer civilisation, and claims it originates from the word {{Transliteration|km|saamnbahang}} ({{Langx|km|សំណប៉ាហាំង}}) meaning '[[tin]]', abundantly found in the state.<ref>{{harvnb|Tan|Tan|1978|p=90}}</ref> The earliest literary reference to the name 'Pahang' was from the chronicle of the [[Liu Song dynasty]], ''[[Book of Song]]'', which records two consecutive envoys received from the kingdom of '[[Old Pahang Kingdom|Pohuang]]' (alternatively ''Panhuang'') between 449 and 457 CE.<ref>{{harvnb|Guy|2014|p=29}}</ref>
+
+==Origin==
+There are at least two theories on the origin of Pahang Malay. Asmah Omar identifies the settlements near the estuary of [[Pahang River]] and its adjacent areas, where the early civilisation of Pahang could have begun, as the place of origin of the dialect before it was diffused inland.<ref>{{harvnb|Asmah Omar|2008|p=311}}</ref> This area includes [[Pekan District|Pekan]], the historical capital of Pahang, which the subdialect of Pahang Malay spoken in the area is named after. This theory is consistent to the known details of Malay settlement patterns in Southeast Asia. Until the 19th century, the Malay population was riverine and maintaining inter-communal link by river and maritime routes.<ref>{{harvnb|Collins|1989|p=248}}</ref>
+
+Another theory by Tarmizi Harsah, suggests that the dialect originated from Ulu Tembeling, in deep hinterland of Pahang. The theory is based on the study of a variant spoken in Ulu Tembeling, also known locally as {{Lang|mis|cakap ulu}} ('the upstream speech') or {{Lang|mis|base lama}} ('the old language').<ref>{{harvnb|Tarmizi Hasrah|Rahim Aman|Shahidi A.H|2013|p=3}}</ref> Although it retains part of the general characteristics of Pahang Malay, the dialect of Ulu Tembeling has the special feature of consonantal diphthongisation at the end of words, which is one of its kind among Malay dialects of the peninsula. Another unique feature of the dialect is that it retains several phonological characteristics of [[History of the Malay language#Ancient Malay|Ancient Malay]], for example, the use of vowel *i and *u, and the addition of glottal consonant at the last position in words ending with vowels.<ref>{{harvnb|Tarmizi Hasrah|Rahim Aman|Shahidi A.H|2013|p=4}}</ref> However, Tarmizi's theory went against the commonly accepted Malay settlement patterns which began at the river mouth and coastal areas before dispersing inland.
+
+==Distribution==
+Pahang Malay is almost exclusively spoken within the state of Pahang, though there are sizeable migrant communities of its native speakers in urban areas like [[Klang Valley]], and other states of the peninsula. Nevertheless, within the state of Pahang, there are at least two other distinct Malay varieties traditionally spoken. Coastal [[Terengganu Malay]], a relative variant with shared lexical, synctatic, and phonetics innovations, is spoken in narrow strip of sometimes discontiguous fishermen villages and towns along the coastline of Pahang.<ref>{{harvnb|Collins|1989|p=251}}</ref> This complicated spatial layering of different Malay variants, often within a few kilometres' radius between hamlets of Pahang Malay speakers along the riverine systems and the Terengganu-speaking coastal fishermen villages, is influenced by the historical movement of Terengganu Malays to that area. For centuries, the coastal line stretching from Terengganu border to the [[Endau]] of Johor, was the heaven for temporary settlements of fishermen from Terengganu and Kelantan who came there during fishing season. Over the time, a well established communities began to develop in areas like [[Beserah]], [[Kuala Pahang]], and [[Kuala Rompin]].<ref>{{harvnb|Collins|1989|p=258}}</ref> Another dialect, not related to Pahang Malay, is spoken in [[Tioman]] island of Pahang and Aur Islands of [[Johor]], and most closely related only to [[Sarawak Malay]], spoken across the [[South China Sea]] in northwest [[Borneo]].<ref>{{harvnb|Collins|1989|p=255}}</ref> Despite the existence these foreign and isolated Malay variants, Pahang Malay remains as the de facto official dialect of the state, predominantly spoken along the lining of its vast riverine systems.
+
+==Dialects and sub-dialects==
+Due to high divergences of the dialects and sub-dialects of Pahang Malay, their classifications remain unclear so far. Among the earliest attempt to classify these dialects and sub-dialects was by Asmah Omar who conducted her study based on the ''[[daerah]]'' (district). She enlisted eight sub-dialects of Pahang Malay, namely the dialects of [[Pekan District|Pekan]], [[Benta]], [[Raub, Pahang|Raub]], Ulu Tembeling, [[Rompin]], [[Temerloh]], [[Kuala Lipis]] and [[Bentong]]. She also named the sub-dialect spoken in the vicinity of Pekan, including the state capital, [[Kuantan]], as the 'standard sub-dialect' and the major source for other sub-dialects spoken inland. Her view is based on the prestige of Pekan and Kuantan as the main economic, cultural and administration centres of the state.<ref>{{harvnb|Asmah Omar|2008|p=294}}</ref>
+
+Other scholars like Collins and Tarmizi Harsah provided an alternative method in this dialectal study, focusing on the geographic units of river basins and coastal strips, rather than on the existing political boundaries.<ref>{{harvnb|Collins|1989|p=247}}</ref><ref>{{harvnb|Tarmizi Hasrah|Rahim Aman|Shahidi A.H|2010|pp=315}}</ref> This is based on the fact that the spread of these sub-dialects is independent of the political divisions of current Malaysian states. On the other hand, both river basins and coastal strips are the features of topography that have greatly shaped the earliest patterns of migration and settlement in the [[Malay world]] of Southeast Asia.<ref>{{harvnb|Collins|1989|p=247}}</ref> Based on this, Tarmizi Harsah identified three main variants of Pahang Malay, spoken along the lining of three main rivers of Pahang; [[Pahang River]], [[Jelai River]] and [[Lipis River]]. He classified these variants further into two main sub-dialects, {{Lang|mis|Hulu Pahang}} ('Upper Pahang') consisting of the Lipis and Jelai rivers variants, and {{Lang|mis|Hilir Pahang}} ('Lower Pahang') consisting of the Pahang River variant.<ref>{{harvnb|Tarmizi Hasrah|Rahim Aman|Shahidi A.H|2010|pp=328}}</ref>
+
+==Characteristics==
+
+===Phonology===
+In general, like many other dialects of Malay language, the differences between Pahang Malay and the Standard Malay are recognized through changes in phonology at the end of the words. The unique identity of Pahang Malay can be traced in three features of phonology; vowels before consonant [± coronal], [[alveolar trill]] and [[diphthong]]s {{IPA|/-ai̯/|}} and {{IPA|/-au̯/}}. The contrast between [[coronal consonant|coronal]]s and [[peripheral consonant|non-coronal]]s is among the first feature recognised by Collins (1983, 1998) and Ajid Che Kob & Mohd Tarmizi (2009). Although this feature is shared among all sub-dialects of Pahang, there are still different vowel realisation patterns found among those variants.<ref>{{harvnb|Tarmizi Hasrah|Rahim Aman|Shahidi A.H|2010|pp=321–322}}</ref> These varied patterns are demonstrated in the following tables.
+
+{| class="wikitable"
+|+ Vowel realisation patterns with coronal consonants<ref>{{harvnb|Tarmizi Hasrah|Rahim Aman|Shahidi A.H|2010|pp=321–322}}</ref>
+|-
+! rowspan="2" style="text-align: center;" | Word
+! rowspan="2" style="text-align: center;" | Standard Malay
+! colspan="3" style="text-align: center;" | Pahang Malay
+! rowspan="2" style="text-align: center;" | Meaning
+|-
+| [[Jelai River]] || [[Lipis River]] || [[Pahang River]]
+|-
+| {{lang|zsm|tangan}} || {{IPA|/taŋan/|lang=zsm}} || {{IPA|[taŋɛ̃]}} || {{IPA|[taŋɛ̃]}} || {{IPA|[taŋæ̃]}} || hand
+|-
+| {{lang|zsm|kanan}} || {{IPA|/kanan/|lang=zsm}} || {{IPA|[kanɛ̃]}} || {{IPA|[kanɛ̃]}} || {{IPA|[kanæ]}} || right (direction)
+|-
+| {{lang|zsm|tahun}} || {{IPA|/tahun/|lang=zsm}} || {{IPA|[taʉ]}} || {{IPA|[taʉ]}} || {{IPA|[tawɛ̃]}} || year
+|-
+| {{lang|zsm|daun}} || {{IPA|/da.un/|lang=zsm}} || {{IPA|[daʉ]}} || {{IPA|[daʉ]}} || {{IPA|[dawɛ]}} || leaf
+|-
+| {{lang|zsm|angin}} || {{IPA|/aŋin/|lang=zsm}} || {{IPA|[aŋˈiː]}} || {{IPA|[aŋˈiː]}} || {{IPA|[aŋiɛ̃]}} || wind
+|-
+| {{lang|zsm|sakit}} || {{IPA|/sakit/|lang=zsm}} || {{IPA|[sakeʔ]}} || {{IPA|[sakeʔ]}} || {{IPA|[sakiɛʔ]}} || pain
+|-
+| {{lang|zsm|bukit}} || {{IPA|/bukit/|lang=zsm}} || {{IPA|[bukeʔ]}}  || {{IPA|[ᵇukeʔ]}} || {{IPA|[bukiɛʔ]}} || hill
+|-
+| {{lang|zsm|lutut}} || {{IPA|/lutut/|lang=zsm}} || {{IPA|[lutʉʔ]}} || {{IPA|[ˡutʉʔ]}} || {{IPA|[lutuɛʔ]}} || knee
+|-
+| {{lang|zsm|perut}} || {{IPA|/pərut/|lang=zsm}} || {{IPA|[pəɣʉʔ]}} || {{IPA|[pəɣʉʔ]}} || {{IPA|[pəɣuɛʔ]}} || stomach
+|-
+| {{lang|zsm|tumpul}} || {{IPA|/tumpul/|lang=zsm}} || {{IPA|[tumpʉ]}} || {{IPA|[ᵗumpʉ]}} || {{IPA|[tumpuɛ]}} || blunt
+|-
+| {{lang|zsm|bakul}} || {{IPA|/bakul/|lang=zsm}} || {{IPA|[bakʉ]}} || {{IPA|[bakʉ]}} || {{IPA|[bakuɛ]}} || basket
+|}
+{| class="wikitable"
+|+ Vowel realisation patterns with non-coronal consonants<ref>{{harvnb|Tarmizi Hasrah|Rahim Aman|Shahidi A.H|2010|p=323}}</ref>
+|-
+! rowspan="2" style="text-align: center;" | Word
+! rowspan="2" style="text-align: center;" | Standard Malay
+! colspan="3" style="text-align: center;" | Pahang Malay
+! rowspan="2" style="text-align: center;" | Meaning
+|-
+| [[Jelai River]] || [[Lipis River]] || [[Pahang River]]
+|-
+| {{lang|zsm|tulang}} || {{IPA|/tulaŋ/|lang=zsm}} || {{IPA|[tula]}} || {{IPA|[tulã<sup>ŋ</sup>]}} || {{IPA|[tulã<sup>ŋ</sup>]}} || Bone
+|-
+| {{lang|zsm|abang}} || {{IPA|/abaŋ/|lang=zsm}} || {{IPA|[aba]}} || {{IPA|[abã<sup>ŋ</sup>]}} || {{IPA|[abã<sup>ŋ</sup>]}} || older brother
+|-
+| {{lang|zsm|hidung}} || {{IPA|/hiduŋ/|lang=zsm}} || {{IPA|[ido]}} || {{IPA|[ido]}} || {{IPA|[idɔ̃ᵊ]}} || nose
+|-
+| {{lang|zsm|jantung}} || {{IPA|/d͡ʒantuŋ/|lang=zsm}} || {{IPA|[dʒanto]}} || {{IPA|[dʒanto]}} || {{IPA|[dʒantɔ̃ᵊ]}} || heart
+|-
+| {{lang|zsm|minum}} || {{IPA|/minum/|lang=zsm}} || {{IPA|[minũː]}} || {{IPA|[minũː]}} || {{IPA|[minɔ̃]}} || drink (verb)
+|-
+| {{lang|zsm|senyum}} || {{IPA|/səɲum/|lang=zsm}} || {{IPA|[səɲnũː]}} || {{IPA|[səɲnũː]}} || {{IPA|[səɲɔ̃ᵊ]}} || smile (verb)
+|-
+| {{lang|zsm|tiup}} || {{IPA|/ti.up/|lang=zsm}} || {{IPA|[tiʲoʔ]}}  || {{IPA|[tiʲoʔ]}} || {{IPA|[tiʲɔʔ]}} || blow
+|-
+| {{lang|zsm|hidup}} || {{IPA|/hidup/|lang=zsm}} || {{IPA|[idoʔ]}} || {{IPA|[idoʔ]}} || {{IPA|[idɔʔ]}} || live (verb)
+|}
+
+The Standard Malay [[alveolar trill]] {{IPA|/-r/}}, at the end of words, is usually omitted in most Malay dialects. But the omitted sound will always be replaced with certain phonetic forms, either through the elongation of consonant or de-articulation of ''[[schwa]]''. Both forms exist in Pahang Malay and are described by linguists as 'very obvious'. Elongation of consonant can be seen in the use of {{IPA|[ɐː]}}, {{IPA|[ɔː]}} and {{IPA|[ɛː]}} in sub-dialect spoken along the Jelai River, while de-articulation of schwa is shown by sub-dialects spoken along the Pahang and Lipis rivers that utilise {{IPA|[ɐᵊ]}}, {{IPA|[ɔᵊ]}} and {{IPA|[ɛᵊ]}}.<ref>{{harvnb|Tarmizi Hasrah|Rahim Aman|Shahidi A.H|2010|pp=323–324}}</ref>
+
+{| class="wikitable"
+|-
+! rowspan="2" style="text-align: center;" | Word
+! rowspan="2" style="text-align: center;" | Standard Malay
+! colspan="3" style="text-align: center;" | Pahang Malay
+! rowspan="2" style="text-align: center;" | Meaning
+|-
+| [[Jelai River]] || [[Lipis River]] || [[Pahang River]]
+|-
+| {{lang|zsm|besar}} || {{IPA|/bəsar/|lang=zsm}} || {{IPA|[bəsɐː]}} || {{IPA|[bəsɐᵊ]}} || {{IPA|[bəsɐᵊ]}} || big
+|-
+| {{lang|zsm|bakar}} || {{IPA|/bakar/|lang=zsm}} || {{IPA|[bakɐː]}} || {{IPA|[bakɐᵊ]}} || {{IPA|[bakɐᵊ]}} || burn
+|-
+| {{lang|zsm|telur}} || {{IPA|/təlur/|lang=zsm}} || {{IPA|[təlɔː]}} || {{IPA|[təlɔᵊ]}} || {{IPA|[təlɔᵊ]}} || egg
+|-
+| {{lang|zsm|tidur}} || {{IPA|/tidur/|lang=zsm}} || {{IPA|[tidɔː]}} || {{IPA|[tidɔᵊ]}} || {{IPA|[tidɔᵊ]}} || sleep
+|-
+| {{lang|zsm|kotor}} || {{IPA|/kotor/|lang=zsm}} || {{IPA|[kɔtɔː]}} || {{IPA|[kɔtɔᵊ]}} || {{IPA|[kɔtɔᵊ]}} || dirty
+|-
+| {{lang|zsm|hilir}} || {{IPA|/hilir/|lang=zsm}} || {{IPA|[ilɛː]}} || {{IPA|[ilɛᵊ]}} || {{IPA|[ilɛᵊ]}} || downstream
+|-
+| {{lang|zsm|pasir}} || {{IPA|/pasir/|lang=zsm}} || {{IPA|[pasɛː]}} || {{IPA|[pasɛᵊ]}} || {{IPA|[pasɛᵊ]}} || sand
+|}
+Common diphthongs found in Standard Malay, {{IPA|/-ai̯/}} and {{IPA|/-au̯/}}, do not exist in Pahang Malay, as both are [[monophthongisation|monophthongised]] instead. This does not means that there are no diphthongs in the dialect at all. Pahang Malay acquired its [[diphthong]]s through the diphthongisation of [[monophthong]]s; for example, the vowel sounds {{IPA|/-i/}} and {{IPA|/-u/}} are diphthongised into {{IPA|[-ij]}} and {{IPA|[-uw]}}. This phenomenon is considered common among many Malay dialects. The following table shows some monophthong realisation for diphthongs {{IPA|/-ai̯/}} and {{IPA|/-au̯/}} in Pahang Malay.<ref>{{harvnb|Tarmizi Hasrah|Rahim Aman|Shahidi A.H|2010|pp=325–326}}</ref>
+
+{| class="wikitable"
+|-
+! rowspan="2" style="text-align: center;" | Word
+! rowspan="2" style="text-align: center;" | Standard Malay
+! colspan="3" style="text-align: center;" | Pahang Malay
+! rowspan="2" style="text-align: center;" | Meaning
+|-
+| [[Jelai River]] || [[Lipis River]] || [[Pahang River]]
+|-
+| {{lang|zsm|petai}} || {{IPA|/pətai̯/|lang=zsm}} || {{IPA|[pətɜ]}} || {{IPA|[pətɜ]}} || {{IPA|[pətɜː]}} || [[Parkia speciosa|stink bean]] (''Parkia speciosa'')
+|-
+| {{lang|zsm|semai}} || {{IPA|/səmai̯/|lang=zsm}} || {{IPA|[səmɛ̃]}} || {{IPA|[səmɛ̃]}} || {{IPA|[səmɛ̃ː]}} || to sow
+|-
+| {{lang|zsm|sungai}} || {{IPA|/suŋai̯/|lang=zsm}} || {{IPA|[suŋɛ̃]}}  || {{IPA|[suŋɛ̃]}} || {{IPA|[suŋɛ̃ː]}} || river
+|-
+| {{lang|zsm|renyai}} || {{IPA|/rəɲai̯/|lang=zsm}} || {{IPA|[ɣəɲɛ̃]}} || {{IPA|[ɣəɲɛ̃]}} || {{IPA|[ɣəɲɛ̃ː]}} || drizzle
+|-
+| {{lang|zsm|kerbau}} || {{IPA|/kərbau̯/|lang=zsm}} || {{IPA|[kəɣbɔ]}} || {{IPA|[kəɣba]}} || {{IPA|[kəɣbaː]}} || buffalo
+|-
+| {{lang|zsm|pisau}} || {{IPA|/pisau̯/|lang=zsm}} || {{IPA|[pisɔ]}} || {{IPA|[pisa]}} || {{IPA|[pisaː]}} || knife
+|-
+| {{lang|zsm|pulau}} || {{IPA|/pulau̯/|lang=zsm}} || {{IPA|[pulɔ]}} || {{IPA|[pula]}} || {{IPA|[pulaː]}} || island
+|}
+
+===Vocabulary===
+The following are selected vocabulary in Pahang Malay as compared to the "standard" Malay used in national-level [[Mass media in Malaysia|Malaysian media]]. Some vocabulary appear to derive from terminology rarely used in Selangor and Johorean dialects base of said "standard" Malay, which are highlighted in brackets.
+
+{| class="wikitable"
+|-
+! style="text-align: center;" | Meaning
+! style="text-align: center;" | Standard Malay
+! style="text-align: center;" | Pahang Malay
+|-
+| you
+| {{lang|zsm|awak}}, {{lang|zsm|anda}} || {{Lang|mis|awok}}/{{Lang|mis|aok}} 
+|-
+| you (plural)
+| {{lang|zsm|awak semua}} || {{Lang|mis|wokme}}/{{Lang|mis|aokme}} 
+|-
+| to repair
+| {{lang|zsm|baiki}} || {{Lang|mis|bele}} 
+|-
+| plastic container
+| {{lang|zsm|bekas plastik}} || {{Lang|mis|molor}} (< {{wikt-lang|ms|mulur}} {{gloss|flexible}}) 
+|-
+| swelling
+| {{lang|zsm|bengkak}} || {{Lang|mis|merenin}} 
+|-
+| to tell
+| {{lang|zsm|beritahu}} || {{Lang|mis|royek}} (< {{wikt-lang|ms|royat}} ~ {{wikt-lang|ms|riwayat}} {{gloss|story}}); {{lang|mis|kabo}} (< {{wikt-lang|ms|khabar}} {{gloss|news}}) 
+|-
+| walking side by side
+| {{lang|zsm|berjalan beriringan}} || {{Lang|mis|berlimbor}} 
+|-
+| oily
+| {{lang|zsm|berminyak}} || {{Lang|mis|berlemin}} 
+|-
+| sweating heavily
+| {{lang|zsm|berpeluh banyak}} || {{Lang|mis|berjejet}} 
+|-
+| verbal argument
+| {{lang|zsm|bertengkar}} || {{Lang|mis|bertonyeh/bertaki}} 
+|-
+| defecation
+| {{lang|zsm|buang air besar}} || {{Lang|mis|ronoh/perot}} 
+|-
+| [[Budu (sauce)|budu]]
+| {{lang|zsm|budu}} || {{Lang|mis|pede}} 
+|-
+| shallow
+| {{lang|zsm|cetek}} || {{Lang|mis|tohor}} 
+|-
+| careless
+| {{lang|zsm|cuai}} || {{Lang|mis|lepe}}  (< {{wikt-lang|ms|alpa}} ~ {{wikt-lang|ms|lepa}})  
+|-
+| stubborn
+| {{lang|zsm|degil}} || {{Lang|mis|babir}} (< {{wikt-lang|ms|babil}}) 
+|-
+| greed/guzzle
+| {{lang|zsm|gelojoh}} || {{Lang|mis|polok}} 
+|-
+| severely defeated
+| {{lang|zsm|kalah teruk}} || {{Lang|mis|lengit}} 
+|-
+| [[Paresthesia|pins and needles]]
+| {{lang|zsm|semut-semut}}, {{lang|zsm|kebas kaki}} || {{Lang|mis|sesemut}}, {{Lang|mis|senyor}} 
+|-
+| why
+| {{lang|zsm|kenapa}} || {{Lang|mis|ngaper}}, {{Lang|mis|matnyer}} 
+|-
+| ragged
+| {{lang|zsm|koyak rabak}} || {{Lang|mis|berjelobei}} 
+|-
+| running helter-skelter
+| {{lang|zsm|lari lintang pukang}} || {{Lang|mis|bercemperidei}} (< {{lang|ms|bercempera}}) 
+|-
+| preoccupied
+| {{lang|zsm|leka}} || {{Lang|mis|ralit}} 
+|-
+| tired
+| {{lang|zsm|letih}} || {{Lang|mis|kehut/kohot/tok rot}} 
+|-
+| shy
+| {{lang|zsm|malu}} || {{Lang|mis|kanyor}} 
+|-
+| they
+| {{lang|zsm|mereka}} || {{Lang|mis|demeh}} 
+|-
+| woozy
+| {{lang|zsm|pening}} || {{Lang|mis|oteng}} 
+|-
+| dirty person
+| {{lang|zsm|pengotor}} || {{Lang|mis|habat}} 
+|-
+| full
+| {{lang|zsm|penuh}} || {{Lang|mis|mombong}} (< {{wikt-lang|ms|mumbung}} {{gloss|filled to the brim [of boats]}}) 
+|-
+| plastic bag
+| {{lang|zsm|beg plastik}} || {{Lang|mis|jabir}} 
+|-
+| friend
+| {{lang|zsm|kawan}}, {{lang|zsm|sahabat}} || {{Lang|mis|rodong}} 
+|-
+|| I
+| {{lang|zsm|aku}}, {{lang|zsm|saya}} || {{plainlist|*{{Lang|mis|kawan}}, {{Lang|mis|kuan}}, {{Lang|mis|kwai}}, ([[Pekan District|Pekan]] minus coastal strip / [[Maran District|Maran]])
+*{{Lang|mis|koi}} (Maran excluding [[Jengka]] vicinity / [[Bera District|Bera]] excluding [[Jempol District|Jempol]] tributaries and distinctively from [[Jelebu District|Jelebu]] tributaries / [[Temerloh District|Temerloh]] excluding Jengka vicinity)
+*{{Lang|mis|kawaeh}}, {{Lang|mis|kweh}}, {{Lang|mis|kawas}} ([[Jerantut District|Jerantut]] excluding Jengka vicinity and distinctively from upper [[Tembeling]] tributaries / [[Lipis District|Lipis]])
+*{{Lang|mis|komeh}}, {{Lang|mis|kome}} (Lipis / [[Raub District|Raub]])
+*{{Lang|mis|keh}}, {{Lang|mis|kaeh}}, {{Lang|mis|kas}} (Lipis / Raub)}}
+|-
+| blanket
+| {{lang|zsm|selimut}} || {{Lang|mis|gebor}} 
+|-
+| reticulated
+| {{lang|zsm|selirat}} || {{Lang|mis|sengkelik}} 
+|-
+| to order
+| {{lang|zsm|suruh}} || {{Lang|mis|nyeraya}} 
+|-
+| white shawl worn by Muslim women while praying
+| {{lang|zsm|telekung}} || {{Lang|mis|mahane}} 
+|-
+| choked
+| {{lang|zsm|tercekik}} || {{Lang|mis|mengkelan}} 
+|-
+| sleep
+| {{lang|zsm|tidur}} || {{Lang|mis|reloh}}  (< {{lang|ms|reluh}}) 
+|-
+| to lie
+| {{lang|zsm|tipu}} || {{Lang|mis|pedo'oh}} 
+|-
+| mattress
+| {{lang|zsm|tilam}} || {{Lang|mis|lece}} 
+|-
+| this one
+| {{lang|zsm|yang ini}} || {{Lang|mis|hok ni}} 
+|-
+| that one
+| {{lang|zsm|yang itu}} || {{Lang|mis|hok tu}} 
+|}
+{| class="wikitable"
+|+ [[Intensifier]]
+|-
+! style="text-align: center;" | Standard Malay
+! style="text-align: center;" | Pahang Malay
+! style="text-align: center;" | Meaning
+|-
+| {{lang|zsm|sangat busuk}} || {{Lang|mis|busuk '''melantong'''}} || very stinky
+|-
+| {{lang|zsm|sangat lawa}} || {{Lang|mis|lawo '''mat'''}} || very beautiful  (cf. ''lawa'' {{wikt-lang|ms|amat}})
+|-
+| {{lang|zsm|sangat cerah}} || {{Lang|mis|ngerlang}} || very fair
+|-
+| {{lang|zsm|sangat hitam}} || {{Lang|mis|itang '''legang'''}} || very dark (cf. ''hitam legam'')
+|-
+| {{lang|zsm|sangat manis}} || {{Lang|mis|manis '''meletiang'''}} || very sweet (cf. ''manis meleting'')
+|-
+| {{lang|zsm|sangat masam}} || {{Lang|mis|masang '''menaung'''}} || very sour
+|-
+| {{lang|zsm|sangat pahit}} || {{Lang|mis|pahit '''lepang'''}} || very bitter
+|-
+| {{lang|zsm|sangat tawar}} || {{Lang|mis|tawor '''heber'''}} || very insipid
+|-
+| {{lang|zsm|sangat tebal}} || {{Lang|mis|tebal '''bakut'''}} || very thick
+|-
+| {{lang|zsm|sangat wangi}} || {{Lang|mis|wangi '''merohong'''}} || very fragrant
+|}
+
+==Sample texts==
+Alternative synonyms more used in formal standard Malay are provided in rounded brackets.
+{| class="wikitable"
+|-
+! style="text-align: center;" | Meaning
+! style="text-align: center;" | Pahang Malay
+! style="text-align: center;" | Pronunciation
+! style="text-align: center;" | Standard Malay correspondence
+|-
+| Wow, the [[rambutan]] is so ripe and sweet|| {{Lang|mis|Poh palih, manih melekang mutan ni}} || {{IPA|[pɔh paliɛh maniɛh mələkã<sup>ŋ</sup> mutæ̃ ni]}}
+| {{lang|zsm|Amboi, manis melekang}} ({{lang|zsm|masak sangat}}) {{lang|zsm|rambutan ini}} 
+|-
+|If you are dirty like this you cannot go out|| {{Lang|mis|Kala bercerakoh macang ni tok leh gi jalan}} || {{IPA|[kalaː bətʃəɣakɔh matʃã<sup>ŋ</sup> ni toʔ leh gi dʒalaæ]}} 
+|{{lang|zsm|Kalau kotor macam ini tidak boleh pergi jalan-jalan}} ({{lang|zsm|bersiar-siar}})
+|-
+|You have to see the doctor, the [[bomoh]]'s job didn't work [on you]|| {{Lang|mis|Aok ni kene bebele dengan dokto, bomo tok jalan}} ||{{IPA|[awɔʔ ni kənə bəbələ dəŋæ doʔtɔ bɔmɔ toʔ dʒalæ]}} 
+|{{lang|zsm|Awak ini kena berbela}} ({{lang|zsm|berubat}}) {{lang|zsm|dengan doktor}}, [{{lang|zsm|berubat dengan}}] {{lang|zsm|bomoh}} [{{lang|zsm|sudah}}] {{lang|zsm|tidak jalan}} ({{lang|zsm|berkesan}})
+|-
+|The kids are too occupied playing the galah panjang on the sand|| {{Lang|mis|Selok budok-budok maen tayang ataih pase}} ||{{IPA|[səlɔʔ budɔʔ-budɔʔ maen tajaŋ ataç pasɛᵊ]}} 
+|{{lang|zsm|Leka budak-budak main galah panjang atas pasir}} 
+|-
+|I don't like the child's behavior|| {{Lang|mis|Koi tok gemor ke pe'el budok tu}} ||{{IPA|[koj toʔ gəmɔ kə peʕɛ̃ː budɔʔ tu]}} 
+|{{lang|zsm|Aku tidak gemar}} ({{lang|zsm|suka}}) {{wikt-lang|ms|fiil}} ({{lang|zsm|perangai}}) {{lang|zsm|budak itu}} 
+|}
+
+==References==
+{{reflist|2}}
+
+==Bibliography==
+* {{Cite book |author=Asmah Omar |title=Susur Galur Bahasa Melayu |date=2008 |publisher=Dewan Bahasa dan Pustaka |isbn=978-9836-298-26-3 |location=Kuala Lumpur |language=ms |trans-title=The Origin of Malay language}}
+* {{Cite journal |last=Collins |first=James Thomas |date=1989 |title=Malay Dialect Research in Malaysia: The Issue of Perspective |url=http://www.sabrizain.org/malaya/library/dialectresearch.pdf |journal=Bijdragen tot de Taal-, Land- en Volkenkunde |volume=145 |issue=2 |pages=235–264 |doi=10.1163/22134379-90003253 |doi-access=free |language=en}}
+* {{Cite web |last=Department of Statistics Malaysia |date=2010 |title=Jumlah Penduduk Mengikut Kumpulan Etnik, Mukim dan Negeri, Malaysia, 2010/Total Population by Ethnic Group, Mukim and State, Malaysia, 2010 – Pahang |url=http://www.statistics.gov.my/portal/download_Population/files/population/05Jadual_Mukim_negeri/Mukim_Pahang.pdf |url-status=dead |archive-url=https://web.archive.org/web/20120227090342/http://www.statistics.gov.my/portal/download_Population/files/population/05Jadual_Mukim_negeri/Mukim_Pahang.pdf |archive-date=2012-02-27 |language=ms,en}}
+* {{Cite book |last=Guy |first=John |title=Lost Kingdoms: Hindu-Buddhist Sculpture of Early Southeast Asia |publisher=Metropolitan Museum of Art |year=2014 |isbn=978-0300-204-37-7 |location=New York |language=en}}
+* {{Cite book |last=Milner |first=Anthony |title=The Malays (The Peoples of South-East Asia and the Pacific) |date=2010 |publisher=Wiley-Blackwell |isbn=978-1444-339-03-1 |language=en}}
+* {{Cite web |last=Pahang Delights |date=2005 |title=Radio Channels in Pahang |url=http://www.pahang-delights.com/radio-channels.html |language=en}}
+* {{Cite book |last=Tan |first=Soo Hai |title=A Portrait of Malaysia and Singapore |last2=Tan |first2=Ding Eing |date=1978 |publisher=Oxford University Press |isbn=978-0195-807-22-6 |language=en}}
+* {{Cite journal |author=Tarmizi Hasrah |author2=Rahim Aman |author3=Shahidi A.H |year=2010 |title=Variasi Dialek Pahang: Keterpisahan Berasaskan Jaringan Sungai |trans-title=Variants of Pahang Dialect: Divergences Based on the Riverine System |url=http://www.ukm.my/j-melayu/images/PDF/pdfl%205/19TARMIZI.pdf |url-status=dead |journal=Jurnal Melayu |language=ms |volume=5 |archive-url=https://web.archive.org/web/20141129035220/http://www.ukm.my/j-melayu/images/PDF/pdfl%205/19TARMIZI.pdf |archive-date=2014-11-29 |access-date=2014-11-15}}
+* {{Cite journal |author=Tarmizi Hasrah |author2=Rahim Aman |author3=Shahidi A.H |year=2013 |title=Sketsa Dialek Melayu Pahang |trans-title=Sketches of Pahang Malay Dialect |url=http://www.myjurnal.my/filebank/published_article/25078/9.pdf |journal=Jurnal Linguistik |language=ms |volume=12 |archive-url=https://web.archive.org/web/20160304001707/http://www.myjurnal.my/filebank/published_article/25078/9.pdf|archive-date=4 March 2016|url-status=dead}}
+
+{{Pahang}}
+{{Languages of Malaysia}}
+{{Nuclear Malayo-Polynesian languages}}
+
+[[Category:Agglutinative languages]]
+[[Category:Malay language]]
+[[Category:Malay-language dialects]]
+[[Category:Languages of Malaysia]]
+[[Category:Malayic languages]]

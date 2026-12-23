@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.0",
+  "retrieved": "2026-12-23",
+  "sources": [
+    {
+      "id": "enwiki-pahang-malay",
+      "title": "Pahang Malay",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1391393208",
+      "page_url": "https://en.wikipedia.org/wiki/Pahang_Malay",
+      "revision_id": 1391393208,
+      "revision_timestamp": "2026-12-14T01:38:58Z",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "retrieved": "2026-12-23",
+      "notes": "Seed vocabulary, intensifiers, phonology tables, and sample texts. The article cites Collins (1989), Asmah Omar (2008), and Tarmizi Hasrah et al. (2010, 2013).",
+      "raw_url": "https://en.wikipedia.org/w/index.php?oldid=1391393208&action=raw",
+      "sha256": "b49c372008046cec0dc0d240520d2a28b16fefba8d6d6056253d41c04a9c5123"
+    },
+    {
+      "id": "mswiki-bahasa-melayu-pahang",
+      "title": "Bahasa Melayu Pahang",
+      "publisher": "Wikipedia (Bahasa Melayu)",
+      "url": "https://ms.wikipedia.org/w/index.php?oldid=6818820",
+      "page_url": "https://ms.wikipedia.org/wiki/Bahasa_Melayu_Pahang",
+      "revision_id": 6818820,
+      "revision_timestamp": "2026-04-06T17:28:05Z",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "retrieved": "2026-12-23",
+      "notes": "Kosa kata, regional pronoun variants, Bunga Bahasa particles, and Kata penguat intensifiers.",
+      "raw_url": "https://ms.wikipedia.org/w/index.php?oldid=6818820&action=raw",
+      "sha256": "0ef7797d77cf948b717d0e35757eda8afebe94920fda81c1bce1add19cd9e347"
+    }
+  ]
+}

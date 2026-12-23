@@ -1,0 +1,15 @@
+Data license: Creative Commons Attribution-ShareAlike 4.0 International
+(CC-BY-SA-4.0)
+
+Scope: the dataset files in data/ (pahang_seed.jsonl, sources.json, schema.json)
+and any derived dataset or exported training file built from them.
+
+License text: https://creativecommons.org/licenses/by-sa/4.0/legalcode
+
+Source material was adapted from the English Wikipedia article "Pahang Malay"
+(revision 1391393208, 2026-12-14T01:38:58Z) and the Malay Wikipedia article
+"Bahasa Melayu Pahang" (revision 6818820, 2026-04-06T17:28:05Z), both available
+under CC-BY-SA-4.0. See ATTRIBUTION.md for details and citations.
+
+Software in this repository is licensed under the MIT License (see LICENSE).
+The CC-BY-SA-4.0 terms apply to the data, not to the software code.
