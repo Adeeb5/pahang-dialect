@@ -47,7 +47,7 @@ adds them to `dialect_to_standard` and `gloss` exports.
 Default counts at v0.1.0:
 
 - 101 text entries × 3 tasks = 303 records
-- with `--include-pronunciation`: 134 × 3 = 402 records
+- with `--include-pronunciation`: 369 records (402 minus 33 `standard_to_dialect` records skipped for IPA-only entries)
 
 ## Workflow A: small fine-tuning experiment
 

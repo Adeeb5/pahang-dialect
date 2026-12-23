@@ -49,6 +49,10 @@ class ExportTests(unittest.TestCase):
         self.assertEqual(len(pronunciation), 33)
         self.assertTrue(all(r["task"] == "dialect_to_standard" for r in pronunciation))
 
+    def test_total_with_pronunciation_is_369(self):
+        records = build_sft_records(self.entries, include_pronunciation=True)
+        self.assertEqual(len(records), 369)
+
     def test_unknown_task_raises(self):
         with self.assertRaises(ValueError):
             build_sft_records(self.entries, ["not-a-task"])
