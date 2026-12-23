@@ -1,14 +1,15 @@
 {
   "reviewed_at": "2026-12-23",
-  "purpose": "Record review status of ten user-supplied Pahang Malay dialect sources (two Scribd dictionaries, six blogs, one Scribd archive document, and one UKM/JATMA journal article).",
-  "scope_note": "The ten requested source slots and two additional blog word lists were checked. The exact URL-to-slot mapping is recorded as roles rather than as a numbered list because the original numbered list was not preserved in this session.",
+  "purpose": "Record review status of user-supplied Pahang Malay dialect sources (two Scribd dictionaries, six blogs, one Scribd archive document, one UKM/JATMA journal article, and the I ♥ PAHANG Facebook page).",
+  "scope_note": "The user-supplied source slots and additional community word lists were checked. The Facebook page was added as a community reference after being supplied in a follow-up message; it was checked logged-out and no post content was extracted. The exact URL-to-slot mapping is recorded as roles rather than as a numbered list because the original numbered list was not preserved in this session.",
   "inclusion_policy": "Community blogs and Scribd uploads were checked but not found to grant an explicit reuse license. They are therefore used only for corroboration and discovery and are not copied into the CC-BY-SA-4.0 seed dataset. The peer-reviewed JATMA article is CC BY 4.0 and its Table 1 data is included with attribution.",
   "summary": {
     "source_slots_requested": 10,
-    "sources_reviewed": 12,
+    "sources_reviewed": 13,
     "included_in_dataset": 1,
-    "not_included_for_redistribution": 11,
-    "additional_blog_checks": 2
+    "not_included_for_redistribution": 12,
+    "additional_blog_checks": 2,
+    "additional_community_page_checks": 1
   },
   "sources": [
     {
@@ -78,6 +79,23 @@
       "included_in_dataset": false,
       "dataset_use": "Corroboration and discoverability only; page text was not copied into data/pahang_seed.jsonl.",
       "notes": "Short factual vocabulary items from this page may overlap seed entries, but the page as a whole is not redistributed."
+    },
+    {
+      "id": "facebook-ilovepahang",
+      "role": "community_facebook_page",
+      "label": "I ♥ PAHANG Facebook page",
+      "url": "https://www.facebook.com/ILOVEPAHANG",
+      "final_url": "https://www.facebook.com/ILOVEPAHANG",
+      "http_status": 200,
+      "content_type": "text/html",
+      "snapshot_bytes": 520416,
+      "snapshot_sha256": "207a52671a8ececa4fcb936376a83c40bd4c7ba82015275d096fa8ff6ba7ba62",
+      "page_title": "I ♥ PAHANG | Pahang Tua",
+      "checked_at": "2026-12-23",
+      "license_status": "No explicit reuse license found on the public page shell; community page content remains with its admin/authors.",
+      "included_in_dataset": false,
+      "dataset_use": "Community reference and corroboration only; page text was not copied into data/pahang_seed.jsonl.",
+      "notes": "Public page description says the fanpage is for Pahang people to gather and uphold 'Loghat Pahang'. The logged-out page shell exposes page metadata and is post-login for post content, so no terms were extracted. The related I Love Pahang blog word list is logged separately as blog-ilovepahang."
     },
     {
       "id": "blog-kumpulanlima95",

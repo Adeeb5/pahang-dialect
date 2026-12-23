@@ -1,12 +1,18 @@
 # Changelog
 
+## Unreleased
+
+- Added the I ♥ PAHANG Facebook page (`facebook.com/ILOVEPAHANG`) to
+  `research/source_review.json` as a community reference checked but not
+  redistributed.
+
 ## 0.2.0 - 2026-12-23
 
 - Added 23 Rompin Malay pronoun IPA entries (`pd-pron-034` to `pd-pron-056`) from
   Junaini Kasdan et al. (2023), Table 1, licensed CC-BY-4.0.
 - Preserved one entry per Table 1 cell and recorded later table/prose character
   variants in entry notes.
-- Added `research/source_review.json` documenting nine community blogs/Scribd word
+- Added `research/source_review.json` documenting community blogs/Scribd word
   lists checked but not redistributed, plus the JATMA article.
 - Extended `scripts/fetch_sources.py` to fetch and verify the JATMA PDF snapshot.
 - Validator accepts `publication_date` for sources that are not wiki revisions.

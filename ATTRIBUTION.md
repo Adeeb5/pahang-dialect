@@ -51,9 +51,10 @@ retrieved on 2026-12-23. The dataset as a whole is distributed under CC-BY-SA-4.
   duplicate forms across pronoun columns. IPA transcriptions were copied verbatim.
   Where later tables or prose in the article print slightly different characters,
   that source variation is recorded in `notes` instead of being silently normalised.
-- Nine additional community word lists (Scribd documents and blogs) were checked for
-  corroboration and logged in `research/source_review.json`, but their text was not
-  copied into the dataset because no explicit reuse license was found.
+- Community word lists (Scribd documents and blogs) and the I ♥ PAHANG Facebook
+  page were checked for corroboration and logged in `research/source_review.json`,
+  but their text was not copied into the dataset because no explicit reuse license
+  was found.
 - No new dialect forms were invented. Entries are marked `source-linked`, not
   `community-reviewed`, until native speakers review them.
 

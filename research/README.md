@@ -9,9 +9,10 @@ Nur Afiqah Azmay and Anis Shahira Shamsuri (2023) from which the 23 Rompin prono
 IPA entries (`pd-pron-034`–`pd-pron-056`) were transcribed; see `../ATTRIBUTION.md`.
 
 `source_review.json` records the URLs, HTTP status, page titles, snapshot hashes,
-and license notes for the nine additional community word lists that were checked
-but not copied into the dataset, plus the JATMA article. Those nine items have no
-explicit reuse license and remain the property of their respective authors.
+and license notes for the community word lists and the I ♥ PAHANG Facebook page
+that were checked but not copied into the dataset, plus the JATMA article. Those
+community items have no explicit reuse license and remain the property of their
+respective authors.
 
 Verify all pinned snapshots without network access:
 

@@ -122,11 +122,12 @@ Verify them with:
 python3 scripts/fetch_sources.py --check
 ```
 
-Nine additional community word lists (two Scribd dictionaries, six blogs, and one
-Scribd archive document), plus two further blog word lists, were checked for
-corroboration and discovery. No explicit
-reuse license was found for them, so their text is **not** copied into the dataset;
-URLs, HTTP status, snapshot hashes, and license notes are recorded in
+Community word lists (two Scribd dictionaries, six blogs, one Scribd archive
+document, and two further blog word lists) plus the
+[I ♥ PAHANG Facebook page](https://www.facebook.com/ILOVEPAHANG) were checked for
+corroboration and discovery. No explicit reuse license was found for them, so their
+text is **not** copied into the dataset; URLs, HTTP status, snapshot hashes, and
+license notes are recorded in
 [`research/source_review.json`](research/source_review.json).
 
 See [`ATTRIBUTION.md`](ATTRIBUTION.md) for detailed attribution, changes made, and

@@ -55,10 +55,10 @@ peer-reviewed journal article, each pinned to a specific revision or publication
 
 The wikitext and PDF snapshots and SHA-256 digests are stored in `research/` and
 `data/sources.json`. No new fieldwork, interviews, audio recordings, or web-scraped
-social media were collected by the dataset author. Nine additional community word
-lists (Scribd documents and blogs), plus two further blog word lists, were checked
-for corroboration only because no explicit reuse license was found; see
-`research/source_review.json`.
+social media were collected by the dataset author. Community word lists (Scribd
+documents and blogs), two further blog word lists, and the I ♥ PAHANG Facebook page
+were checked for corroboration only because no explicit reuse license was found;
+see `research/source_review.json`.
 
 ### Preprocessing
 

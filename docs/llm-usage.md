@@ -99,8 +99,9 @@ glosses. Be careful:
 ## Caveats and responsible use
 
 - This is not a conversational corpus, not audio, and not native-speaker validated.
-- Nine additional community blogs and Scribd word lists were checked for corroboration
-  only and are not included in the dataset; see `research/source_review.json`.
+- Community blogs, Scribd word lists, and the I ♥ PAHANG Facebook page were checked
+  for corroboration only and are not included in the dataset; see
+  `research/source_review.json`.
 - Pahang Malay varies by river/region; many entries use `Pahang (general)`.
 - Variants are preserved as attested alternatives, not as judgment of correctness.
 - Do not use model output from this tiny dataset as an authoritative translation for

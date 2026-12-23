@@ -101,7 +101,7 @@ class DatasetTests(unittest.TestCase):
         self.assertEqual(review["summary"]["source_slots_requested"], 10)
         included = [s for s in review["sources"] if s["included_in_dataset"]]
         self.assertEqual([s["id"] for s in included], ["jatma-2023-rompin-pronouns"])
-        self.assertEqual(len(review["sources"]) - len(included), 11)
+        self.assertEqual(len(review["sources"]) - len(included), 12)
         for source in review["sources"]:
             self.assertTrue(source["url"].startswith("http"))
             self.assertTrue(source["license_status"])
